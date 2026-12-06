@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Rocket Media - Servicios | Soluciones Multimedia</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/servicios.css">
+  <script src="js/servicios.js" defer></script>
+  <link rel="icon" type="image/x-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+<body class="bg-[#0b0d13] text-on-surface min-h-screen selection:bg-secondary-container selection:text-on-secondary-container">
+
+  <!-- FONDO UNIFICADO DE ESTRELLAS -->
+  <div class="stars-bg" aria-hidden="true">
+    <div class="stars-layer stars-layer-1"></div>
+    <div class="stars-layer stars-layer-2"></div>
+    <div class="stars-layer stars-layer-3"></div>
+  </div>
+
+  <!-- HEADER / NAVEGACIÓN -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface-container border-b-2 border-surface-bright">
+    <div class="h-20 w-full max-w-[1440px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between">
+      <!-- Identidad y Marca -->
+      <div class="flex items-center gap-space-md">
+        <div class="flex flex-col gap-0.5 select-none" aria-hidden="true">
+          <span class="w-2 h-2 bg-primary-container inline-block"></span>
+          <span class="w-2 h-2 bg-secondary-container inline-block"></span>
+          <span class="w-2 h-2 bg-tertiary-container inline-block"></span>
+        </div>
+        <a class="flex items-center gap-space-sm" href="index.html">
+          <img src="img/rocket logo.png" alt="rocket logo">
+        </a>
+        <div class="hidden xl:flex items-center gap-space-xs ml-space-sm px-2 py-0.5 bg-surface-container-lowest border border-outline-variant font-label-sm text-label-sm text-secondary-fixed">
+          <span class="w-1.5 h-1.5 bg-secondary-fixed inline-block animate-pulse"></span>ONLINE // BOGOTÁ
+        </div>
+      </div>
+
+      <!-- Menú Escritorio -->
+      <nav class="hidden md:flex items-center gap-space-lg font-label-lg text-label-lg">
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" href="index.html">Inicio</a>
+        <a aria-current="page" class="transition-colors tracking-widest text-secondary-fixed underline decoration-2 underline-offset-8" href="servicios.html">Servicios</a>
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" href="portafolio.html">Portafolio</a>
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" href="nosotros.html">Nosotros</a>
+      </nav>
+
+      <!-- Botón Contáctanos y Hamburguesa Móvil -->
+      <div class="flex items-center gap-space-sm sm:gap-space-md">
+        <a class="bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-3 sm:px-space-md py-1.5 sm:py-space-sm border-2 border-surface-container-lowest shadow-[3px_3px_0px_#000000] hover:bg-tertiary-container hover:text-on-tertiary-container hover:shadow-[3px_3px_0px_#88fb04] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all tracking-wider inline-flex items-center justify-center text-xs sm:text-sm" href="contactanos.html">Contáctanos</a>
+        <!-- Botón Móvil -->
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden flex items-center justify-center w-9 h-9 bg-surface-container-lowest border-2 border-surface-bright text-secondary-fixed shadow-[2px_2px_0px_#000000] hover:bg-surface-bright active:translate-x-0.5 active:translate-y-0.5 transition-all">
+          <span class="material-symbols-outlined text-[22px]" id="mobile-menu-icon">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-surface-container-lowest border-b-2 border-secondary-container px-margin-mobile py-4 shadow-[0_12px_24px_rgba(0,0,0,0.9)]">
+      <div class="flex flex-col gap-2 font-label-lg text-label-lg">
+        <div class="flex items-center justify-between pb-2 mb-1 border-b border-surface-bright text-label-sm text-secondary-fixed">
+          <span class="flex items-center gap-1.5 font-mono"><span class="w-2 h-2 bg-secondary-fixed animate-pulse inline-block"></span>CANAL // NAVEGACIÓN</span>
+          <span class="text-outline-variant font-mono">BOGOTÁ HQ</span>
+        </div>
+        <a class="px-3 py-2 border border-transparent text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" href="index.html">▶ Inicio</a>
+        <a class="px-3 py-2 border border-secondary-fixed bg-surface-container text-secondary-fixed font-bold shadow-[2px_2px_0px_#88fb04] transition-all" href="servicios.html">▶ Servicios</a>
+        <a class="px-3 py-2 border border-transparent text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" href="portafolio.html">▶ Portafolio</a>
+        <a class="px-3 py-2 border border-transparent text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" href="nosotros.html">▶ Nosotros</a>
+        <a class="px-3 py-2 border border-transparent text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" href="contactanos.html">▶ Contáctanos</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="w-full pt-20 min-h-screen">
+    <div class="flex flex-col w-full">
+
+      <!-- PAGE HEADER: CRT HUD CALIBRATION SCREEN -->
+      <section class="relative w-full bg-surface-container-lowest/80 px-margin-mobile lg:px-margin py-space-xl border-b border-surface-bright">
+        <div class="max-w-[1440px] mx-auto flex items-center justify-between pb-space-sm mb-space-md text-primary">
+          <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+            <span class="inline-block w-2.5 h-2.5 bg-secondary-container shadow-[2px_2px_0px_#000000]"></span>
+            <span class="text-secondary-fixed font-mono">// MATRIZ DE SERVICIOS MULTIMEDIA</span>
+          </div>
+          <div class="flex items-center gap-1.5 select-none">
+            <span class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000]"></span>
+            <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000]"></span>
+            <span class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000]"></span>
+          </div>
+        </div>
+
+        <div class="max-w-[1440px] mx-auto flex flex-col md:flex-row md:items-end justify-between gap-space-lg relative z-10">
+          <div class="flex flex-col gap-space-xs">
+            <h1 class="text-display-lg text-on-surface tracking-tighter">
+              Servicios
+            </h1>
+            <p class="text-body-lg text-on-surface-variant max-w-xl">
+              Soluciones multimedia y creativas adaptadas a cada medio y formato digital.
+            </p>
+          </div>
+
+          <!-- Live Terminal Status Panel -->
+          <div class="bg-surface-container p-space-md shadow-[4px_4px_0px_#000000] border border-surface-bright flex flex-col gap-1.5 min-w-[260px]">
+            <div class="flex justify-between items-center font-label-sm text-label-sm text-outline border-b border-surface-bright pb-1">
+              <span class="text-on-surface-variant">ESTADO DE SEÑAL</span>
+              <span class="text-secondary-fixed font-mono">60 FPS // ONLINE</span>
+            </div>
+            <div class="font-label-md text-label-md flex items-center justify-between">
+              <span class="text-on-surface-variant">CATEGORÍAS:</span>
+              <span class="text-secondary-fixed font-bold">4 DISCIPLINAS</span>
+            </div>
+            <div class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-between">
+              <span>LATENCIA: 12ms</span>
+              <span class="text-primary font-mono">BOGOTÁ CO</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 1: DESARROLLO WEB -->
+      <section class="w-full bg-surface/60 border-b border-surface-bright/50 px-margin-mobile lg:px-margin py-space-xl relative">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <!-- Text & Detail Column -->
+          <div class="lg:col-span-7 flex flex-col gap-space-md z-10">
+            <div class="flex items-center justify-between bg-surface-container p-space-sm shadow-[4px_4px_0px_#000000] border-l-4 border-secondary-container">
+              <div class="flex items-center gap-space-sm">
+                <div class="w-8 h-8 bg-secondary-container flex items-center justify-center shadow-[2px_2px_0px_#000000]">
+                  <span class="material-symbols-outlined text-[#000000] text-[20px] font-bold">code</span>
+                </div>
+                <span class="font-label-sm text-label-sm tracking-widest text-secondary-fixed">CAT-01 // INFRAESTRUCTURA DIGITAL</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="w-3 h-3 bg-secondary-container"></span>
+                <span class="w-3 h-3 bg-primary-container"></span>
+                <span class="w-3 h-3 bg-tertiary-container"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-space-xs">
+              <h2 class="text-headline-lg tracking-tight text-white">
+                Desarrollo web
+              </h2>
+              <p class="text-body-lg text-secondary-fixed font-medium">
+                Diseño, codificación y programación de páginas web y plataformas interactivas.
+              </p>
+            </div>
+
+            <!-- Spec Feature Checklist -->
+            <div class="bg-surface-container p-space-md shadow-[4px_4px_0px_#000000] border border-surface-bright flex flex-col gap-space-sm">
+              <span class="font-label-sm text-label-sm text-secondary-fixed font-mono">// ESPECIFICACIONES TÉCNICAS</span>
+              <ul class="flex flex-col gap-space-xs">
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Diseño web responsive adaptable a cualquier dispositivo</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Codificación limpia, modular y semántica</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Programación frontend &amp; backend de alto rendimiento</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a class="inline-flex items-center gap-space-sm bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-space-lg py-space-sm shadow-[4px_4px_0px_#000000] hover:bg-tertiary-container hover:text-on-tertiary-container hover:shadow-[4px_4px_0px_#88fb04] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all tracking-wider" href="contactanos.html">
+                <span class="material-symbols-outlined text-[18px]">terminal</span>
+                <span>Solicitar este servicio</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Mockup Side (Uniform Container) -->
+          <div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+            <div class="service-media-frame">
+              <div class="service-media-header">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 bg-secondary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-primary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-tertiary-container shadow-[1px_1px_0px_#000000]"></span>
+                </div>
+                <span class="font-label-sm text-label-sm text-secondary-fixed tracking-wider font-mono">DEV_MODULE://WEB_APP</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CODE: 01</span>
+              </div>
+              <div class="service-img-container">
+                <img src="img/web1.png" alt="Desarrollo Web - Rocket Media">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2: DISEÑO -->
+      <section class="w-full bg-surface-container-low/60 border-b border-surface-bright/50 px-margin-mobile lg:px-margin py-space-xl relative">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <!-- Mockup Side (Uniform Container) -->
+          <div class="lg:col-span-5 order-2 lg:order-1 relative mt-space-lg lg:mt-0">
+            <div class="service-media-frame">
+              <div class="service-media-header">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 bg-tertiary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-secondary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-primary-container shadow-[1px_1px_0px_#000000]"></span>
+                </div>
+                <span class="font-label-sm text-label-sm text-tertiary tracking-wider font-mono">DSN_MODULE://IDENTITY</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CODE: 02</span>
+              </div>
+              <div class="service-img-container">
+                <img src="img/diseño3.png" alt="Diseño Gráfico e Identidad - Rocket Media">
+              </div>
+            </div>
+          </div>
+
+          <!-- Text & Detail Column -->
+          <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-space-md z-10">
+            <div class="flex items-center justify-between bg-surface-container p-space-sm shadow-[4px_4px_0px_#000000] border-l-4 border-tertiary-container">
+              <div class="flex items-center gap-space-sm">
+                <div class="w-8 h-8 bg-tertiary-container flex items-center justify-center shadow-[2px_2px_0px_#000000]">
+                  <span class="material-symbols-outlined text-white text-[20px] font-bold">draw</span>
+                </div>
+                <span class="font-label-sm text-label-sm tracking-widest text-tertiary">CAT-02 // SÍNTESIS VISUAL</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="w-3 h-3 bg-tertiary-container"></span>
+                <span class="w-3 h-3 bg-secondary-container"></span>
+                <span class="w-3 h-3 bg-primary-container"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-space-xs">
+              <h2 class="text-headline-lg tracking-tight text-white">
+                Diseño
+              </h2>
+              <p class="text-body-lg text-tertiary font-medium">
+                Creación y evolución de identidad de marca, packaging y motion design.
+              </p>
+            </div>
+
+            <div class="bg-surface-container p-space-md shadow-[4px_4px_0px_#000000] border border-surface-bright flex flex-col gap-space-sm">
+              <span class="font-label-sm text-label-sm text-tertiary font-mono">// DISCIPLINAS ARTÍSTICAS</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
+                <div class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Branding e identidad visual</span>
+                </div>
+                <div class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Rebranding estratégico</span>
+                </div>
+                <div class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Diseño de packaging y etiquetas</span>
+                </div>
+                <div class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Ilustración y dirección de arte</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <a class="inline-flex items-center gap-space-sm bg-tertiary-container text-on-tertiary-container font-label-lg text-label-lg px-space-lg py-space-sm shadow-[4px_4px_0px_#000000] hover:bg-secondary-container hover:text-on-secondary-container hover:shadow-[4px_4px_0px_#d12173] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all tracking-wider" href="contactanos.html">
+                <span class="material-symbols-outlined text-[18px]">palette</span>
+                <span>Solicitar este servicio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3: MARKETING DIGITAL -->
+      <section class="w-full bg-surface/60 border-b border-surface-bright/50 px-margin-mobile lg:px-margin py-space-xl relative">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <!-- Text & Detail Column -->
+          <div class="lg:col-span-7 flex flex-col gap-space-md z-10">
+            <div class="flex items-center justify-between bg-surface-container p-space-sm shadow-[4px_4px_0px_#000000] border-l-4 border-primary-container">
+              <div class="flex items-center gap-space-sm">
+                <div class="w-8 h-8 bg-primary-container flex items-center justify-center shadow-[2px_2px_0px_#000000]">
+                  <span class="material-symbols-outlined text-white text-[20px] font-bold">campaign</span>
+                </div>
+                <span class="font-label-sm text-label-sm tracking-widest text-primary">CAT-03 // ALCANCE Y TRANSMISIÓN</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="w-3 h-3 bg-primary-container"></span>
+                <span class="w-3 h-3 bg-secondary-container"></span>
+                <span class="w-3 h-3 bg-tertiary-container"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-space-xs">
+              <h2 class="text-headline-lg tracking-tight text-white">
+                Marketing digital
+              </h2>
+              <p class="text-body-lg text-primary font-medium">
+                Gestión de comunidades, creación de contenido y campañas de posicionamiento.
+              </p>
+            </div>
+
+            <div class="bg-surface-container p-space-md shadow-[4px_4px_0px_#000000] border border-surface-bright flex flex-col gap-space-sm">
+              <span class="font-label-sm text-label-sm text-primary font-mono">// ESTRATEGIA DE CRECIMIENTO</span>
+              <ul class="flex flex-col gap-space-xs">
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Gestión estratégica de redes sociales (Instagram, TikTok, LinkedIn)</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Producción de contenido interactivo y piezas audiovisuales</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-white select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Campañas de pauta digital y segmentación de audiencia</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a class="inline-flex items-center gap-space-sm bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-lg py-space-sm shadow-[4px_4px_0px_#000000] hover:bg-secondary-container hover:text-on-secondary-container hover:shadow-[4px_4px_0px_#1e69e2] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all tracking-wider" href="contactanos.html">
+                <span class="material-symbols-outlined text-[18px]">ads_click</span>
+                <span>Solicitar este servicio</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Mockup Side (Uniform Container) -->
+          <div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+            <div class="service-media-frame">
+              <div class="service-media-header">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 bg-primary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-secondary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-tertiary-container shadow-[1px_1px_0px_#000000]"></span>
+                </div>
+                <span class="font-label-sm text-label-sm text-primary tracking-wider font-mono">MKT_RADAR://CAMPAIGN</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CODE: 03</span>
+              </div>
+              <div class="service-img-container">
+                <img src="img/marketing1.jpeg" alt="Marketing Digital - Rocket Media">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 4: UX/UI -->
+      <section class="w-full bg-surface-container-low/60 border-b border-surface-bright/50 px-margin-mobile lg:px-margin py-space-xl relative">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <!-- Mockup Side (Uniform Container) -->
+          <div class="lg:col-span-5 order-2 lg:order-1 relative mt-space-lg lg:mt-0">
+            <div class="service-media-frame">
+              <div class="service-media-header">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 bg-secondary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-tertiary-container shadow-[1px_1px_0px_#000000]"></span>
+                  <span class="w-2.5 h-2.5 bg-primary-container shadow-[1px_1px_0px_#000000]"></span>
+                </div>
+                <span class="font-label-sm text-label-sm text-secondary-fixed tracking-wider font-mono">UX_LAB://WIREFRAMES</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CODE: 04</span>
+              </div>
+              <div class="service-img-container">
+                <img src="img/ux1.jpeg" alt="UX/UI Design - Rocket Media">
+              </div>
+            </div>
+          </div>
+
+          <!-- Text & Detail Column -->
+          <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-space-md z-10">
+            <div class="flex items-center justify-between bg-surface-container p-space-sm shadow-[4px_4px_0px_#000000] border-l-4 border-secondary-container">
+              <div class="flex items-center gap-space-sm">
+                <div class="w-8 h-8 bg-secondary-container flex items-center justify-center shadow-[2px_2px_0px_#000000]">
+                  <span class="material-symbols-outlined text-[#000000] text-[20px] font-bold">touch_app</span>
+                </div>
+                <span class="font-label-sm text-label-sm tracking-widest text-secondary-fixed">CAT-04 // INTERACCIÓN HUMANO-SISTEMA</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="w-3 h-3 bg-secondary-container"></span>
+                <span class="w-3 h-3 bg-primary-container"></span>
+                <span class="w-3 h-3 bg-tertiary-container"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-space-xs">
+              <h2 class="text-headline-lg tracking-tight text-white">
+                UX/UI
+              </h2>
+              <p class="text-body-lg text-secondary-fixed font-medium">
+                Productos y experiencias digitales centradas en el usuario con interfaces intuitivas.
+              </p>
+            </div>
+
+            <div class="bg-surface-container p-space-md shadow-[4px_4px_0px_#000000] border border-surface-bright flex flex-col gap-space-sm">
+              <span class="font-label-sm text-label-sm text-secondary-fixed font-mono">// EXPERIENCIA DE USUARIO</span>
+              <ul class="flex flex-col gap-space-xs">
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Arquitectura de información y diseño de flujos de usuario</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Prototipado interactivo y pruebas de usabilidad</span>
+                </li>
+                <li class="flex items-center gap-space-sm p-space-xs hover:bg-surface-container-high transition-colors">
+                  <span class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000] flex items-center justify-center text-[9px] font-bold text-black select-none">▶</span>
+                  <span class="text-body-md text-white font-medium">Sistemas de diseño modulares (Design Systems) y UI kits</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a class="inline-flex items-center gap-space-sm bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-space-lg py-space-sm shadow-[4px_4px_0px_#000000] hover:bg-tertiary-container hover:text-on-tertiary-container hover:shadow-[4px_4px_0px_#88fb04] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all tracking-wider" href="contactanos.html">
+                <span class="material-symbols-outlined text-[18px]">devices</span>
+                <span>Solicitar este servicio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSING SECTION: HIGH-CONTRAST ARCADE CTA PANEL -->
+      <section class="w-full bg-surface-container-lowest/80 px-margin-mobile lg:px-margin py-space-xl relative">
+        <div class="max-w-[1440px] mx-auto">
+          <div class="bg-surface-container p-space-lg lg:p-space-xl shadow-[8px_8px_0px_#000000] border-2 border-surface-bright relative">
+            <div class="flex items-center justify-between pb-space-sm border-b border-surface-bright mb-space-lg">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 bg-secondary-container shadow-[2px_2px_0px_#000000]"></span>
+                <span class="font-label-sm text-label-sm tracking-widest text-secondary-fixed font-mono">// TRANSMISIÓN DIRECTA • INICIAR MISIÓN</span>
+              </div>
+              <div class="flex items-center gap-1.5 select-none">
+                <span class="w-3 h-3 bg-primary-container shadow-[1px_1px_0px_#000000]"></span>
+                <span class="w-3 h-3 bg-secondary-container shadow-[1px_1px_0px_#000000]"></span>
+                <span class="w-3 h-3 bg-tertiary-container shadow-[1px_1px_0px_#000000]"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+              <div class="flex flex-col gap-space-xs max-w-2xl">
+                <span class="font-label-md text-label-md text-secondary-fixed tracking-widest flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">bolt</span> INSERT COIN • PROYECTOS MULTIMEDIA
+                </span>
+                <h3 class="text-headline-lg text-on-surface tracking-tight">
+                  ¿Tienes un proyecto en mente?
+                </h3>
+                <p class="text-body-md text-on-surface-variant">
+                  Conectamos directores creativos, programadores y diseñadores en Bogotá para producir experiencias memorables.
+                </p>
+              </div>
+
+              <div class="flex-shrink-0">
+                <a class="inline-flex items-center justify-center gap-space-sm bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-space-xl py-space-md border-2 border-surface-container-lowest shadow-[4px_4px_0px_#000000] hover:bg-tertiary-container hover:text-on-tertiary-container hover:shadow-[4px_4px_0px_#88fb04] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all tracking-wider text-center" href="contactanos.html">
+                  <span class="material-symbols-outlined text-[20px]">send</span>
+                  <span>Contáctanos</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="w-full bg-surface-container-lowest border-t-2 border-surface-bright relative">
+    <div class="w-full max-w-[1440px] mx-auto px-margin-mobile lg:px-margin py-space-xl">
+      <div class="flex justify-between items-start mb-space-lg">
+        <div class="flex items-center gap-1.5">
+          <div class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000]"></div>
+          <div class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000]"></div>
+          <div class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000]"></div>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <div class="w-3 h-3 bg-tertiary-container shadow-[2px_2px_0px_#000000]"></div>
+          <div class="w-3 h-3 bg-secondary-container shadow-[2px_2px_0px_#000000]"></div>
+          <div class="w-3 h-3 bg-primary-container shadow-[2px_2px_0px_#000000]"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-space-xl">
+        <div class="md:col-span-4 flex flex-col gap-space-sm">
+          <div class="flex items-center gap-space-sm mb-space-xs">
+            <img src="img/rocket logo.png" alt="rocket logo">
+          </div>
+          <p class="text-body-sm text-on-surface-variant max-w-sm">Estudio de producción multimedia y cinematografía digital retrofuturista con base operativa en Bogotá, Colombia.</p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-space-xs">
+          <span class="font-label-sm text-label-sm text-primary tracking-widest mb-space-xs">// NAVEGACIÓN PRINCIPAL</span>
+          <div class="flex flex-wrap md:flex-col gap-space-xs font-label-md text-label-md">
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="index.html">▶ Inicio</a>
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="servicios.html">▶ Servicios</a>
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="portafolio.html">▶ Portafolio</a>
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="nosotros.html">▶ Nosotros</a>
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="contactanos.html">▶ Contáctanos</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-space-xs">
+          <span class="font-label-sm text-label-sm text-tertiary tracking-widest mb-space-xs">// CANALES &amp; TRANSMISIÓN</span>
+          <div class="flex flex-col gap-space-xs text-body-sm">
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-space-xs" href="https://www.instagram.com/rocketmedia_col/" rel="noopener noreferrer" target="_blank">
+              <span class="font-label-md text-label-md text-secondary-container">IG</span> Instagram @RocketMedia_col
+            </a>
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-space-xs" href="https://tiktok.com/@RocketMediaOfficial" rel="noopener noreferrer" target="_blank">
+              <span class="font-label-md text-label-md text-tertiary">TT</span> TikTok @RocketMediaOfficial
+            </a>
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-space-xs" href="contactanos.html">
+              <span class="font-label-md text-label-md text-primary">WEB</span> Formulario de contacto
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-space-md border-t border-outline-variant flex flex-col sm:flex-row justify-between items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant text-center sm:text-left">
+        <span>Rocket Media © 2026 • Agencia y productora multimedia • Colombia</span>
+        <span class="px-2 py-1 bg-surface-container text-secondary-fixed border border-surface-bright">ESTADO: CRT-SIGNAL HI-FI</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
